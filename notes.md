@@ -1,4 +1,5 @@
 # Shell cheat sheet
+My notes from learning the Linux shell in WSL Ubuntu.
 
 ## Moving around and looking
 - `pwd` : shows which folder I am in
