@@ -20,6 +20,7 @@ My notes from learning the Linux shell in WSL Ubuntu.
 - `head -n 2 file` : shows the first 2 lines
 - `tail -n 2 file` : shows the last 2 lines
 - `echo "text"` : prints the text, and with > or >> it writes it into a file
+- `wc -l file` : counts the lines in a file
 
 ## Searching and counting
 - `grep "text" file` : shows lines that contain the text
