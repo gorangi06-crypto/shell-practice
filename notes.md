@@ -9,7 +9,7 @@ My notes from learning the Linux shell in WSL Ubuntu.
 - `cd ..` : go one folder up
 - `cd ~` : go to my home folder
 - `mkdir name` : make a new folder
-- `touch file` : creates an empty file
+- `touch file` : makes an empty file
 
 ## Files
 - `cat file` : shows everything inside a file
