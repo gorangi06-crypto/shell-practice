@@ -54,7 +54,7 @@ My notes from learning the Linux shell in WSL Ubuntu.
 - `bash script.sh` : runs a script file
 - `code .` : opens the current folder in VS Code
 
-## Git (names only, we practise these on Wed)
+## Git: the daily cycle (add, commit, push)
 - `git add` : working tree to staging
 - `git commit` : staging to local history
 - `git push` : local to GitHub
